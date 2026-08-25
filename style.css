@@ -1,0 +1,669 @@
+*{
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    justify-content: center;
+    align-self: center;
+    overflow-x: hidden;
+    background-color: whitesmoke;
+    animation: scrolling linear;
+}
+@keyframes scrolling {
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+/* Entete de page*/
+header{
+   display: flex;
+   width: 100%;
+   min-height: 60px;
+   height: auto;
+   background-color: white;
+   border-bottom: 2px solid rgb(224, 116, 94);
+   border-radius: 20px;
+   justify-content: space-between;
+   align-items: center;
+   position: fixed;
+   top: 0;
+   z-index: 1;
+}
+.Logo{
+    flex-shrink: 0;
+    margin-left: 20px;
+}
+.Logo svg{
+    width:100px;
+    height: 40px;
+    margin-top: 5px;
+    padding-left: 30px;
+    object-fit: cover;
+    fill: rgb(224, 116, 94);
+}
+/*.navbar-toggle{
+    display: flex;
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: rgb(224, 116, 94);
+    transition: all 0.3s ease-in-out;
+}*/
+nav{
+    padding-right: 20px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+    text-align: left;
+    color: rgb(224, 116, 94);
+    padding: 8px;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+/*Fin entete de page */
+
+/*Debut de la section*/
+section{
+    background-color: rgb(224, 116, 94);
+    border-radius: 15px;
+    width: 100%;
+    min-height: 350px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    justify-content: space-around;
+    align-items: center;
+}
+.section1 h1{
+    text-align: left;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 10px;
+    padding-left:90px;
+    font-size: 40px;
+}
+.section1 h1 span{
+    color: white;
+    font-size: 40px;
+}
+.section1 p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    padding-left: 90px;
+    font-size: medium;
+}
+.section1 a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 10px;
+    font-size: 15px;
+    backdrop-filter: bur(10px);
+    font-weight: bold;
+}
+
+.btn{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 30px;
+    color: black;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-left: 90px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: black;
+    transform: scale(1.1);
+    color: white;
+}
+.section2 img{
+    object-fit: cover;
+    background-color: white;
+    border: 1px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    width: 300px;
+    height: 300px;
+    margin: 25px;
+    padding: 10px;
+    float: inline-end;
+    outline: 3px dotted white;
+    outline-offset: 3px;
+}
+/*Fin de la section*/
+
+/*Debut de la premiere div(conteneur) pour la partie mes services*/
+.titre{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin-top: 30px;
+}
+.titre span{
+    color: rgb(224, 116, 94);
+}
+.myservices{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+.myservices .item{
+    background-color: white;
+    color: rgb(15, 61, 58);
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 1px 1px black;
+    /*box-shadow: 2px 1px 1px 1px rgb(15, 61, 58);*/
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    min-height: 250px;
+    height: auto;
+}
+.myservices .item h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 10px;
+}
+.myservices .item p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin: 10px;
+}
+.myservices .item:hover{
+    background-color: rgb(224, 116, 94);
+    color: white;
+    fill: white;
+    transform: scale(0.9);
+}
+.icon-skills{
+   width:100px;
+   height: 100px;
+   padding: 10px;
+}
+/*Fin de la div*/
+
+/*Debut de la deuxieme div pour representer la partie mon education et mes competences*/
+
+.mycontainer{
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+.myeducation, .myskill {
+    flex: 1 1 450px;
+    max-width: 550px;
+}
+.mycontainer .myeducation{
+    display: block;
+    background-color: white;
+    border-radius: 20px;
+    margin: 0px;
+}
+.myeducation h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: start;
+    color: black;
+    padding-left: 10px;
+    width: auto;
+}
+.myeducation span{
+    color: rgb(224, 116, 94);
+}
+.mycontainer .myeducation .edu{
+    display: flex;
+    justify-content: flex-start;
+    background-color: rgb(224, 116, 94);
+    margin: 10px;
+    border-radius: 10px;
+    padding: 5px;
+}
+.edu svg{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    fill: white;
+}
+.edu h3{
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    font-weight: 700;
+}
+.edu .learn{
+    display: block;
+    padding: 0px;
+}
+.school{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: white;
+}
+.myskill{
+    display: block;
+    background-color: white;
+    border-radius: 20px;
+}
+.myskill h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: start;
+    color: black;
+    padding-left: 10px;
+    width: auto;
+}
+.myskill span{
+    color: rgb(224, 116, 94);
+}
+.myskill .competence{
+    display: grid;
+    gap: 8px;
+    padding: 10px;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.competence div{
+    width: 100%;
+    max-width: 200px;
+    min-height: 150px;
+    height: auto;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    /*width: 200px;
+    height: 150px;*/
+}
+.icon_html{
+    fill: orangered;
+    width: 80px;
+    height: 80px;
+}
+.icon_css{
+    fill: blue;
+    width: 80px;
+    height: 80px;
+}
+.icon_wordpress{
+    fill: royalblue;
+    width: 80px;
+    height: 80px;
+}
+.icon_database{
+    width: 80px;
+    height: 80px;
+}
+figcaption{
+    font-weight: 300;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+/*Fin de la div*/
+
+/*Debut de la prochaine div qui represente mes projets*/
+.myproject{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+
+    /*display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    width: auto;*/
+}
+.myproject .project{
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    text-align: center;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 2px 2px 1px 1px black;
+}
+.project img{
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    border-bottom: 2px solid rgb(15, 61, 58);
+}
+.project h2{
+    text-align: left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-left: 10px;
+    font-size: 20px;
+    color: rgb(15, 61, 58);
+}
+.project p{
+    text-align: justify;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: rgb(15, 61, 58);
+}
+/*fin de la div*/
+
+/*Debut de la derniere div pour la partie contact*/
+
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+.box, .formulaire{
+    flex: 1 1 450px;
+    max-width: 550px;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    background-color: white;
+    border-radius: 20px;
+    margin: 0;
+}
+.box .contact{
+    display: block;
+    width: 100%;
+    max-width: 400px;
+}
+.box .contact .info{
+    display: flex;
+    justify-content: flex-start;
+
+}
+.contact h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.contact span{
+    color: rgb(224, 116, 94);
+}
+.info svg{
+    width: 25px;
+    height: 25px;
+    fill: rgb(15, 61, 58);
+}
+.info a{
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(15, 61, 58);
+    padding-left: 10px;
+}
+.info .details{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(15, 61, 58);
+    padding-left: 10px;
+
+}
+.formulaire {
+    margin-right: 20px;
+    margin-top: 10px;
+    text-align: center;
+    background-color: white;
+    border-radius: 20px;
+    margin: 0;
+}
+.formulaire input, .formulaire textarea {
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+}
+.formulaire input{
+    height: 35px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 2px solid rgb(224, 116, 94);
+    outline: none;
+    padding: 5px;
+    margin-top: 10px;
+}
+.formulaire textarea{
+    min-height: 100px;
+    height: auto;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 2px solid rgb(224, 116, 94);
+    outline: none;
+    padding: 5px;
+    resize: none;
+}
+.formulaire button{
+    width: 225px;
+    background-color: rgb(224, 116, 94);
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/*pied de page*/
+
+footer{
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    width: 100%;
+    min-height: 60px;
+    height: auto;
+}
+.pied_page {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(39, 38, 38);
+    margin: auto;
+}
+.liens, .reseau {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    min-height: 100px;
+}
+.container-lien{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.liens h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    text-align: center;
+}
+
+
+.liens ul li{
+    list-style-type: none;
+}
+.liens ul li a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: white;
+}
+.liens ul li a:hover{
+    color: rgb(224, 116, 94);
+}
+.log svg{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    fill: white;
+    margin-top: -40px;
+}
+.reseau{
+    display: block;
+    height: 100px;
+    text-align: center;
+}
+#icon-reseau{
+    display: flex;
+    justify-content: space-between;
+}
+
+.reseau h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+}
+.reseau svg{
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    fill: rgb(224, 116, 94);
+}
+.reseau svg:hover{
+    fill: white;
+}
+.end{
+    width: 100%;
+    text-align: center;
+    background-color: rgb(39, 38, 38);
+    opacity: 0.8;
+    border-top: 1px solid white;
+}
+.end p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: white;
+}
+.end span{
+    color: rgb(224, 116, 94);
+}
+
+/* responsive*/
+@media (max-width:768px) {
+    header{
+       justify-self: center;
+       align-items: center;
+    }
+    .Logo{
+        margin: 0;
+    }
+    .Logo img{
+        object-fit: cover;
+    }
+    nav{
+        padding: 0;
+    }
+    nav ul{
+        gap: 8px;
+    }
+    section{
+        margin-top: 80px;
+    }
+    .section1 h1, .section1 p{
+        text-align: left;
+        font: 30px;
+        padding: 5px;
+        margin: 10px;
+    }
+    #btn{
+        margin: 10px;
+    }
+    .liens{
+        display: none;
+    }
+    .log{
+        display: none;
+    }
+    .formulaire input, .formulaire textarea {
+    max-width: 90%;
+    box-sizing: border-box;
+    margin: 8px;
+}
+.box .contact{
+    margin: 8px;
+}
+}
+
+@media (max-width:360px) {
+    .btn{
+        margin-left: 10px;
+    }
+    
+}
+
+@media (max-width:375px) {
+    .btn{
+        margin-left: 10px;
+    }
+    
+}
+@media (max-width:884px) {
+    .section1 h1{
+        padding-left: 10px;
+    }
+    .section1 p{
+        padding-left: 10px;
+    }
+    .btn{
+        margin-left: 10px;
+    }
+    #icon-reseau{
+        justify-content: space-around;
+    }
+    
+}
