@@ -1,81 +1,74 @@
-*{
+* {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
 }
-body{
+
+body {
     justify-content: center;
     align-self: center;
     overflow-x: hidden;
     background-color: whitesmoke;
     animation: scrolling linear;
 }
+
 @keyframes scrolling {
-    from{
+    from {
         opacity: 0;
         scale: 0.5;
     }
-    to{
+
+    to {
         opacity: 1;
         scale: 1;
     }
 }
 
 /* Entete de page*/
-header{
-   display: flex;
-   width: 100%;
-   min-height: 60px;
-   height: auto;
-   background-color: white;
-   border-bottom: 2px solid rgb(224, 116, 94);
-   border-radius: 20px;
-   justify-content: space-between;
-   align-items: center;
-   position: fixed;
-   top: 0;
-   z-index: 1;
+header {
+    display: flex;
+    width: 100%;
+    min-height: 60px;
+    height: auto;
+    background-color: white;
+    border-bottom: 2px solid rgb(224, 116, 94);
+    border-radius: 20px;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1;
 }
-.Logo{
+
+.Logo {
     flex-shrink: 0;
     margin-left: 20px;
 }
-.Logo svg{
-    width:100px;
+
+.Logo svg {
+    width: 100px;
     height: 40px;
     margin-top: 5px;
     padding-left: 30px;
     object-fit: cover;
     fill: rgb(224, 116, 94);
 }
-/*.navbar-toggle{
-    display: flex;
-    display: none;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 10px;
-}
-.bar{
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px auto;
-    background-color: rgb(224, 116, 94);
-    transition: all 0.3s ease-in-out;
-}*/
-nav{
+
+nav {
     padding-right: 20px;
 }
-nav ul{
+
+nav ul {
     display: flex;
     align-items: center;
     gap: 35px;
 }
-nav ul li{
+
+nav ul li {
     list-style-type: none;
 }
-nav ul li a{
+
+nav ul li a {
     text-decoration: none;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 15px;
@@ -83,14 +76,24 @@ nav ul li a{
     color: rgb(224, 116, 94);
     padding: 8px;
 }
-nav ul li a:hover{
+
+nav ul li a:hover {
     text-decoration: underline;
     text-decoration-thickness: 2px;
 }
+
+.menu-hamburger {
+    position: absolute;
+    top: 15px;
+    right: 40px;
+    width: 35px;
+    display: none;
+}
+
 /*Fin entete de page */
 
 /*Debut de la section*/
-section{
+section {
     background-color: rgb(224, 116, 94);
     border-radius: 15px;
     width: 100%;
@@ -102,26 +105,30 @@ section{
     justify-content: space-around;
     align-items: center;
 }
-.section1 h1{
+
+.section1 h1 {
     text-align: left;
     color: black;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     padding-top: 10px;
-    padding-left:90px;
+    padding-left: 90px;
     font-size: 40px;
 }
-.section1 h1 span{
+
+.section1 h1 span {
     color: white;
     font-size: 40px;
 }
-.section1 p{
+
+.section1 p {
     color: white;
     font-family: Arial, Helvetica, sans-serif;
     text-align: justify;
     padding-left: 90px;
     font-size: medium;
 }
-.section1 a{
+
+.section1 a {
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     color: white;
@@ -134,7 +141,7 @@ section{
     font-weight: bold;
 }
 
-.btn{
+.btn {
     background-color: white;
     font-family: Arial, Helvetica, sans-serif;
     border-radius: 30px;
@@ -146,12 +153,14 @@ section{
     font-size: 15px;
     font-weight: bold;
 }
-.btn:hover{
+
+.btn:hover {
     background-color: black;
     transform: scale(1.1);
     color: white;
 }
-.section2 img{
+
+.section2 img {
     object-fit: cover;
     background-color: white;
     border: 1px;
@@ -165,18 +174,21 @@ section{
     outline: 3px dotted white;
     outline-offset: 3px;
 }
+
 /*Fin de la section*/
 
 /*Debut de la premiere div(conteneur) pour la partie mes services*/
-.titre{
+.titre {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: center;
     margin-top: 30px;
 }
-.titre span{
+
+.titre span {
     color: rgb(224, 116, 94);
 }
-.myservices{
+
+.myservices {
     width: 100%;
     max-width: 1200px;
     margin: auto;
@@ -186,7 +198,8 @@ section{
     align-items: center;
     gap: 20px;
 }
-.myservices .item{
+
+.myservices .item {
     background-color: white;
     color: rgb(15, 61, 58);
     margin: 10px;
@@ -201,31 +214,36 @@ section{
     min-height: 250px;
     height: auto;
 }
-.myservices .item h2{
+
+.myservices .item h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 10px;
 }
-.myservices .item p{
+
+.myservices .item p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     margin: 10px;
 }
-.myservices .item:hover{
+
+.myservices .item:hover {
     background-color: rgb(224, 116, 94);
     color: white;
     fill: white;
     transform: scale(0.9);
 }
-.icon-skills{
-   width:100px;
-   height: 100px;
-   padding: 10px;
+
+.icon-skills {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
 }
+
 /*Fin de la div*/
 
 /*Debut de la deuxieme div pour representer la partie mon education et mes competences*/
 
-.mycontainer{
+.mycontainer {
     width: 100%;
     max-width: 1200px;
     margin: 30px auto 0;
@@ -235,27 +253,33 @@ section{
     justify-content: center;
     align-items: stretch;
 }
-.myeducation, .myskill {
+
+.myeducation,
+.myskill {
     flex: 1 1 450px;
     max-width: 550px;
 }
-.mycontainer .myeducation{
+
+.mycontainer .myeducation {
     display: block;
     background-color: white;
     border-radius: 20px;
     margin: 0px;
 }
-.myeducation h2{
+
+.myeducation h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: start;
     color: black;
     padding-left: 10px;
     width: auto;
 }
-.myeducation span{
+
+.myeducation span {
     color: rgb(224, 116, 94);
 }
-.mycontainer .myeducation .edu{
+
+.mycontainer .myeducation .edu {
     display: flex;
     justify-content: flex-start;
     background-color: rgb(224, 116, 94);
@@ -263,43 +287,51 @@ section{
     border-radius: 10px;
     padding: 5px;
 }
-.edu svg{
+
+.edu svg {
     width: 60px;
     height: 60px;
     object-fit: cover;
     fill: white;
 }
-.edu h3{
+
+.edu h3 {
     font-size: 15px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: black;
     font-weight: 700;
 }
-.edu .learn{
+
+.edu .learn {
     display: block;
     padding: 0px;
 }
-.school{
+
+.school {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 12px;
     color: white;
 }
-.myskill{
+
+.myskill {
     display: block;
     background-color: white;
     border-radius: 20px;
 }
-.myskill h2{
+
+.myskill h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: start;
     color: black;
     padding-left: 10px;
     width: auto;
 }
-.myskill span{
+
+.myskill span {
     color: rgb(224, 116, 94);
 }
-.myskill .competence{
+
+.myskill .competence {
     display: grid;
     gap: 8px;
     padding: 10px;
@@ -308,7 +340,8 @@ section{
     align-content: center;
     text-align: center;
 }
-.competence div{
+
+.competence div {
     width: 100%;
     max-width: 200px;
     min-height: 150px;
@@ -318,34 +351,40 @@ section{
     /*width: 200px;
     height: 150px;*/
 }
-.icon_html{
+
+.icon_html {
     fill: orangered;
     width: 80px;
     height: 80px;
 }
-.icon_css{
+
+.icon_css {
     fill: blue;
     width: 80px;
     height: 80px;
 }
-.icon_wordpress{
+
+.icon_wordpress {
     fill: royalblue;
     width: 80px;
     height: 80px;
 }
-.icon_database{
+
+.icon_database {
     width: 80px;
     height: 80px;
 }
-figcaption{
+
+figcaption {
     font-weight: 300;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px;
 }
+
 /*Fin de la div*/
 
 /*Debut de la prochaine div qui represente mes projets*/
-.myproject{
+.myproject {
     width: 100%;
     max-width: 1200px;
     margin: auto;
@@ -361,7 +400,8 @@ figcaption{
     padding: 20px;
     width: auto;*/
 }
-.myproject .project{
+
+.myproject .project {
     width: 100%;
     max-width: 350px;
     height: auto;
@@ -370,21 +410,24 @@ figcaption{
     background-color: white;
     box-shadow: 2px 2px 1px 1px black;
 }
-.project img{
+
+.project img {
     width: 100%;
     height: 210px;
     object-fit: cover;
     border-radius: 10px;
     border-bottom: 2px solid rgb(15, 61, 58);
 }
-.project h2{
+
+.project h2 {
     text-align: left;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     padding-left: 10px;
     font-size: 20px;
     color: rgb(15, 61, 58);
 }
-.project p{
+
+.project p {
     text-align: justify;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px;
@@ -392,11 +435,12 @@ figcaption{
     padding-right: 10px;
     color: rgb(15, 61, 58);
 }
+
 /*fin de la div*/
 
 /*Debut de la derniere div pour la partie contact*/
 
-.container{
+.container {
     width: 100%;
     max-width: 1200px;
     margin: 30px auto 0;
@@ -406,11 +450,14 @@ figcaption{
     justify-content: center;
     align-items: stretch;
 }
-.box, .formulaire{
+
+.box,
+.formulaire {
     flex: 1 1 450px;
     max-width: 550px;
 }
-.box{
+
+.box {
     display: flex;
     justify-content: center;
     align-items: stretch;
@@ -418,41 +465,49 @@ figcaption{
     border-radius: 20px;
     margin: 0;
 }
-.box .contact{
+
+.box .contact {
     display: block;
     width: 100%;
     max-width: 400px;
 }
-.box .contact .info{
+
+.box .contact .info {
     display: flex;
     justify-content: flex-start;
 
 }
-.contact h2{
+
+.contact h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
-.contact span{
+
+.contact span {
     color: rgb(224, 116, 94);
 }
-.info svg{
+
+.info svg {
     width: 25px;
     height: 25px;
     fill: rgb(15, 61, 58);
 }
-.info a{
+
+.info a {
     text-decoration: none;
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
     color: rgb(15, 61, 58);
     padding-left: 10px;
 }
-.info .details{
+
+.info .details {
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
     color: rgb(15, 61, 58);
     padding-left: 10px;
 
 }
+
 .formulaire {
     margin-right: 20px;
     margin-top: 10px;
@@ -461,12 +516,27 @@ figcaption{
     border-radius: 20px;
     margin: 0;
 }
-.formulaire input, .formulaire textarea {
+
+.formulaire p {
+    text-align: left;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    margin-left: 50px;
+}
+
+#msg4 {
+    color: green;
+}
+
+.formulaire input,
+.formulaire textarea {
     width: 100%;
     max-width: 450px;
     box-sizing: border-box;
 }
-.formulaire input{
+
+.formulaire input {
     height: 35px;
     border-radius: 20px;
     background-color: transparent;
@@ -475,7 +545,8 @@ figcaption{
     padding: 5px;
     margin-top: 10px;
 }
-.formulaire textarea{
+
+.formulaire textarea {
     min-height: 100px;
     height: auto;
     border-radius: 20px;
@@ -485,7 +556,8 @@ figcaption{
     padding: 5px;
     resize: none;
 }
-.formulaire button{
+
+.formulaire button {
     width: 225px;
     background-color: rgb(224, 116, 94);
     color: white;
@@ -501,7 +573,7 @@ figcaption{
 
 /*pied de page*/
 
-footer{
+footer {
     display: flex;
     flex-direction: column;
     margin-top: 100px;
@@ -509,6 +581,7 @@ footer{
     min-height: 60px;
     height: auto;
 }
+
 .pied_page {
     width: 100%;
     display: flex;
@@ -517,153 +590,251 @@ footer{
     background-color: rgb(39, 38, 38);
     margin: auto;
 }
-.liens, .reseau {
+
+.liens,
+.reseau {
     width: 100%;
     max-width: 400px;
     height: auto;
     min-height: 100px;
 }
-.container-lien{
+
+.container-lien {
     display: flex;
     justify-content: space-between;
     text-align: center;
 }
-.liens h3{
+
+.liens h3 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: white;
     text-align: center;
 }
 
 
-.liens ul li{
+.liens ul li {
     list-style-type: none;
 }
-.liens ul li a{
+
+.liens ul li a {
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     color: white;
 }
-.liens ul li a:hover{
+
+.liens ul li a:hover {
     color: rgb(224, 116, 94);
 }
-.log svg{
+
+.log svg {
     width: 100px;
     height: 100px;
     object-fit: cover;
     fill: white;
     margin-top: -40px;
 }
-.reseau{
+
+.reseau {
     display: block;
     height: 100px;
     text-align: center;
 }
-#icon-reseau{
+
+#icon-reseau {
     display: flex;
     justify-content: space-between;
 }
 
-.reseau h3{
+.reseau h3 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: white;
 }
-.reseau svg{
+
+.reseau svg {
     width: 50px;
     height: 50px;
     padding: 10px;
     fill: rgb(224, 116, 94);
 }
-.reseau svg:hover{
+
+.reseau svg:hover {
     fill: white;
 }
-.end{
+
+.end {
     width: 100%;
     text-align: center;
     background-color: rgb(39, 38, 38);
     opacity: 0.8;
     border-top: 1px solid white;
 }
-.end p{
+
+.end p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 10px;
     color: white;
 }
-.end span{
+
+.end span {
     color: rgb(224, 116, 94);
 }
 
 /* responsive*/
 @media (max-width:768px) {
-    header{
-       justify-self: center;
-       align-items: center;
+
+    header {
+        width: 100%;
+        height: 60px;
+        min-height: 60px;
+        padding: 0 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 0 0 15px 15px;
     }
-    .Logo{
+
+    .Logo {
         margin: 0;
     }
-    .Logo img{
-        object-fit: cover;
+
+    .Logo svg {
+        width: 75px;
+        height: 40px;
+        padding-left: 0;
+        margin-top: 0;
     }
-    nav{
+
+    .menu-hamburger {
+        display: block;
+        position: static;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+        background-color: white;
+        opacity: 1;
+        border-radius: 0 0 15px 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    header nav.mobile-menu {
+        display: block;
+    }
+
+    header nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin: 0;
         padding: 0;
     }
-    nav ul{
-        gap: 8px;
+
+    header nav ul li {
+        width: 100%;
+        margin: 0;
+        list-style: none;
     }
-    section{
+
+    header nav ul li a {
+        display: block;
+        width: 100%;
+        padding: 14px 20px;
+        text-align: center;
+    }
+
+    section {
         margin-top: 80px;
     }
-    .section1 h1, .section1 p{
+
+    .section1 h1,
+    .section1 p {
         text-align: left;
         font: 30px;
         padding: 5px;
         margin: 10px;
     }
-    #btn{
+
+    #btn {
         margin: 10px;
     }
-    .liens{
+
+    .liens {
         display: none;
     }
-    .log{
+
+    .log {
         display: none;
     }
-    .formulaire input, .formulaire textarea {
-    max-width: 90%;
-    box-sizing: border-box;
-    margin: 8px;
+
+    .formulaire input,
+    .formulaire textarea {
+        max-width: 90%;
+        box-sizing: border-box;
+        margin: 8px;
+    }
+
+    .box .contact {
+        margin: 8px;
+    }
 }
-.box .contact{
-    margin: 8px;
-}
+
+@media screen and (max-width: 375px) {
+
+    header {
+        padding: 0 10px;
+    }
+
+    .Logo svg {
+        width: 65px;
+    }
+
+    .menu-hamburger {
+        width: 28px;
+        height: 28px;
+    }
 }
 
 @media (max-width:360px) {
-    .btn{
+    .btn {
         margin-left: 10px;
     }
-    
+
 }
 
 @media (max-width:375px) {
-    .btn{
+    .btn {
         margin-left: 10px;
     }
-    
+
 }
+
 @media (max-width:884px) {
-    .section1 h1{
+    .section1 h1 {
         padding-left: 10px;
     }
-    .section1 p{
+
+    .section1 p {
         padding-left: 10px;
     }
-    .btn{
+
+    .btn {
         margin-left: 10px;
     }
-    #icon-reseau{
+
+    #icon-reseau {
         justify-content: space-around;
     }
-    
+
 }

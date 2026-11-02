@@ -33,6 +33,7 @@
                 <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
+            <img src="images/menu_icon.png" alt="menu hamburger"  class="menu-hamburger">
         </header>
 
         <!-- une section dans la page-->
@@ -41,10 +42,10 @@
                 <h1>Hello,<span> Je suis  Arielle Orcella</span></h1>
                 <p>Étudiante en informatique spécialisée en développement d'applications,<br> je suis passionnée par la création d'expériences numériques à la fois <br> fonctionnelles et esthétiques. Curieuse et créative, je combine la <br> logique du code et la sensibilité du web design pour donner vie à des <br> projets modernes et intuitifs.</p>
                 <button id="contact" class="btn">Contact me</button>
-                <a href="C:\Users\Desktop Arielle\Desktop\Fichiers\cv-de-arielle-orcella-chuenteu-foaleng.pdf" download="" target="_blank">Telecharger mon cv</a>
+                <a href="cv-de-arielle-orcella-chuenteu-foaleng.pdf" download="" target="_blank">Telecharger mon cv</a>
             </div>
             <div class="section2">
-                <img src="C:\Users\Desktop Arielle\Desktop\Projet semaine 1\images\arielle.png" alt="Une photo de moi">
+                <img src="images\arielle.png" alt="Une photo de moi">
             </div>
         </section>
 
@@ -138,17 +139,17 @@
         <div class="myproject" id="projet">
 
             <div class="project">
-                <img src="C:\Users\Desktop Arielle\Desktop\Projet semaine 1\images\construction.jpg" alt="">
+                <img src="images\construction.jpg" alt="">
                 <h2>Application de gestion d'une agence de construction</h2>
                 <p>Application complète pour gérer les chantiers, les ouvriers, le matériel et les finances. Elle permet de suivre l'avancement des projets en temps réel et de centraliser toutes les données de l'agence.</p>
             </div>
             <div class="project">
-                <img src="C:\Users\Desktop Arielle\Desktop\Projet semaine 1\images\etablissement.jpg" alt="">
+                <img src="images\etablissement.jpg" alt="">
                 <h2>Application de gestion d'un etablissement</h2>
                 <p>Solution digitale pour administrer un établissement scolaire. Gestion des élèves, des enseignants, des notes et des paiements, avec un tableau de bord intuitif pour simplifier le quotidien.</p>
             </div>
             <div class="project">
-                <img src="C:\Users\Desktop Arielle\Desktop\Projet semaine 1\images\couture.jpg" alt="">
+                <img src="images\couture.jpg" alt="">
                 <h2>Application de mise en relation client/tailleur</h2>
                 <p>Plateforme qui connecte les clients à des tailleurs près de chez eux. Le client envoie ses modèles, prend ses mesures et suit sa commande, le tailleur gère ses clients et ses créations plus facilement.</p>
             </div>
@@ -185,12 +186,17 @@
                 </div>
             </div>
             <div class="formulaire">
-                <form action="" method="post">
-                    <input type="text" name="Nom" id="Nom" placeholder="Entrer votre nom" required><br><br>
-                    <input type="email" name="email" id="email" placeholder="arielle@gmail.com" required><br><br>
-                    <input type="tel" name="Telephone" id="Telephone" placeholder="numero de telephone" required><br><br>
+                <form id="monFormulaire" action="" method="post">
+                    <input type="text" name="Nom" id="nom" placeholder="Entrer votre nom"><br><br>
+                    <p id="msg"></p>
+                    <input type="email" name="email" id="email" placeholder="arielle@gmail.com"><br><br>
+                    <p id="msg1"></p>
+                    <input type="tel" name="Telephone" id="telephone" placeholder="EX: XXXXXXXXX"><br><br>
+                    <p id="msg2"></p>
                     <textarea name="message" id="message" rows="10" cols="10" placeholder="Entrer votre message"></textarea><br><br>
-                    <button type="submit">Envoyer</button>
+                    <p id="msg3"></p>
+                    <button id="bouton" type="submit">Envoyer</button>
+                    <p id="msg4"></p>
                 </form>
 
             </div>
@@ -240,6 +246,6 @@
             </div>
             <div class="end"><p>Copyrigth@2026 by <span> Arielle chuenteu </span></p></div>
         </footer>
-        
+        <script src="fichier.js"></script>
     </body>
 </html>
